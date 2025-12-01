@@ -14,3 +14,11 @@ Machine Learning.
 
 To get started with this project, clone the repository and
 navigate to the `python-for-ml` folder.
+
+## Bonus
+
+A simple Python script was added inside the `python-for-ml` folder:
+
+### python.py
+
+This script prints a welcome message.
